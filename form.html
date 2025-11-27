@@ -1,0 +1,131 @@
+<!DOCTYPEhtml>
+<html>
+    <head>
+        <title>Personal Details</title>
+    </head>
+    <body>
+        
+        <h1 style="text-align: center;">Registraion Form</h1>
+        
+        <form action="get">
+<fieldset>
+      <legend>Personal Information</legend>
+        <label for="Fullname">Full Name</label>
+        <input type="text" id="Fullname" placeholder="Enter your Full Name" required>
+    <br><br>
+
+                         <label>Gender:  </label>
+        <input type="radio" name="Gender" value="Male" >Male
+      
+
+         <input type="radio" name="Gender" value="Female" >Female
+        
+
+         <input type="radio" name="Gender" value="other" >Other
+        <br><br>
+
+
+
+           <label for="Fathername">Father Name</label>
+        <input type="text" id="Fathername" placeholder="ENter your Father Name" required>
+        <br><br>
+
+           <label for="Mothername">Mother Name</label>
+        <input type="text" id="Mothername" placeholder="Enter your Mother Name" required>
+        <br><br>
+
+                 
+          <label for="Country">Select country</label>
+         <select id="Country" name="Country" >
+            <option value="1">Nepal</option>
+            <option value="2">India</option>
+            <option value="3">China</option>
+         </select>
+
+         <br><br>
+
+           <label for="Contace">Contact No</label>
+        <input type="text" id="Contact" placeholder="Enter your phone number" pattern="[0-9]" maxlength="10" required>
+        <br><br>
+
+           <label for="Email">Email</label>
+        <input type="email" id="Email" placeholder="Enter your email" required>
+        <br><br>
+</fieldset>
+
+<br><br>
+
+    <fieldset>
+           <legend>Login Details</legend>
+          
+                 
+              <label for="Email">Email</label>
+        <input type="email" id="Email" required>
+        <br><br>
+
+           <label for="password">Password</label>
+        <input type="password" id="password" required>
+        <br><br>
+       
+
+        <input type="submit" value="Login">
+
+
+     </fieldset>
+
+
+    <br><br>
+      
+      <fieldset>
+        <legend>Qualifications & Documents</legend>
+
+                   <label for="Education">Choose your highest level Education</label>
+                   <select name="Education" id="Education">
+                     <option value="1">Select your Highest level levelEducation</option>
+                     <option value="2">+2</option>
+                     <option value="3">Bacehlors</option>
+                     <option value="4">Masters</option>
+                     <option value="5">PhD</option>
+                   </select>
+       
+    
+        <br><br>
+
+                                <label for="Degree">Degree/Certificate Name</label>
+        <input type="text" id="Degree" placeholder="Enter your Degree/Certificate Name" size="50">
+        <br><br>
+
+                               <label for="Institution">Institution Name</label>
+        <input type="text" id="Institution" placeholder="Enter your Institution Name" required>
+        <br><br>
+
+
+
+
+        <h3 style="text-align: center;">Documents</h3>
+
+                   <label for="Citizenship">Citizenship</label>
+        <input type="file" id="Citizenship" required>
+        
+
+                 <label for="Transcript">Transcript</label>
+        <input type="file" id="Transcript" required>
+        
+
+                 <label for="Portfolio">Portfolio</label>
+        <input type="file" id="Portfolio" required>
+        
+        
+ 
+
+
+      </fieldset>
+
+
+       <br><br>
+
+
+      <button type="submit" style="text-align: center;" id="submitButton">Submit</button>
+      </form>
+    </body>
+</html>
