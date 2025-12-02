@@ -1,0 +1,31 @@
+* { color: black }
+
+#title { background-color: yellow }
+
+p { background-color: lightblue }
+
+.special { background-color: pink }
+
+.box > span { background-color: orange }
+
+.outer span { color: red }
+
+h3 + p { background-color: lightgreen }
+
+h4 ~ p { background-color: violet }
+
+input[type="text"] { background-color: beige }
+
+a[href$=".com"] { color: blue }
+
+a[href^="https"] { color: green }
+
+a[href*="learn"] { background-color: lightgray }
+
+input[type="email"] { background-color: lightyellow }
+
+p[data-info] { color: purple }
+
+div[class~="tag"] { background-color: salmon }
+
+div[class|="lang"] { background-color: lightcoral }
